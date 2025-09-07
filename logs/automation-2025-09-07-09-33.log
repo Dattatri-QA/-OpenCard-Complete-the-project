@@ -1,0 +1,56 @@
+09:19:07.344 [main] INFO  com.testCases.TC003_LoginDDT - ****** Starting TC003_LoginDDT ******
+09:19:07.825 [main] INFO  com.testCases.TC003_LoginDDT - ****** Starting LoginPage ******
+09:19:08.160 [main] INFO  com.testCases.TC003_LoginDDT - ****** Checking MyAccountPage ******
+09:19:39.021 [main] INFO  com.testCases.TC003_LoginDDT - ****** Finished TC003_LoginDDT ******
+09:19:39.041 [main] INFO  com.testCases.TC003_LoginDDT - ****** Starting TC003_LoginDDT ******
+09:19:39.742 [main] INFO  com.testCases.TC003_LoginDDT - ****** Starting LoginPage ******
+09:19:40.098 [main] INFO  com.testCases.TC003_LoginDDT - ****** Checking MyAccountPage ******
+09:20:11.070 [main] INFO  com.testCases.TC003_LoginDDT - ****** Finished TC003_LoginDDT ******
+09:20:11.095 [main] INFO  com.testCases.TC003_LoginDDT - ****** Starting TC003_LoginDDT ******
+09:20:11.817 [main] INFO  com.testCases.TC003_LoginDDT - ****** Starting LoginPage ******
+09:20:12.792 [main] INFO  com.testCases.TC003_LoginDDT - ****** Checking MyAccountPage ******
+09:20:42.875 [main] INFO  com.testCases.TC003_LoginDDT - ****** Finished TC003_LoginDDT ******
+09:20:42.885 [main] INFO  com.testCases.TC003_LoginDDT - ****** Starting TC003_LoginDDT ******
+09:20:43.567 [main] INFO  com.testCases.TC003_LoginDDT - ****** Starting LoginPage ******
+09:20:44.532 [main] INFO  com.testCases.TC003_LoginDDT - ****** Checking MyAccountPage ******
+09:21:14.629 [main] INFO  com.testCases.TC003_LoginDDT - ****** Finished TC003_LoginDDT ******
+09:29:22.490 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+09:29:22.673 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+09:29:50.631 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+09:29:50.769 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+09:31:16.855 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+09:31:17.081 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+09:31:21.783 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+09:31:21.905 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting MyAccount ******
+09:31:22.490 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting LoginPage ******
+09:31:23.854 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest MyAccountPage******
+09:31:23.918 [main] INFO  com.testCases.TC002_LoginTest - ****** Finished TC002_LoginTest ******
+09:31:44.161 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+09:31:44.405 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+09:31:48.357 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+09:31:48.528 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting MyAccount ******
+09:31:48.860 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting LoginPage ******
+09:31:50.542 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest MyAccountPage******
+09:31:50.633 [main] INFO  com.testCases.TC002_LoginTest - ****** Finished TC002_LoginTest ******
+09:32:39.119 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+09:32:39.407 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+09:32:43.107 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+09:32:43.219 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting MyAccount ******
+09:32:43.610 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting LoginPage ******
+09:32:43.944 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest MyAccountPage******
+09:32:45.054 [main] INFO  com.testCases.TC002_LoginTest - ****** Finished TC002_LoginTest ******
+09:33:21.097 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+09:33:21.321 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+09:33:32.724 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"

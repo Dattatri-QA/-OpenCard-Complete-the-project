@@ -1,0 +1,42 @@
+15:24:30.376 [main] ERROR com.testCases.TC001_AccountRegisterTest - ❌ Failed to capture screenshot: tab crashed
+  (Session info: chrome=140.0.7339.80)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [c099e92a691943fb8a735325e26ee777, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.80, chrome: {chromedriverVersion: 140.0.7339.80 (670b6f192f46..., userDataDir: /tmp/.org.chromium.Chromium...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:34149}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://172.18.0.3:4444/sessio..., se:cdpVersion: 140.0.7339.80, se:containerName: d5f6822acd82, se:deleteSessionOnUi: true, se:downloadsEnabled: true, se:noVncPort: 7900, se:vnc: ws://172.18.0.3:4444/sessio..., se:vncEnabled: true, se:vncLocalAddress: ws://172.18.0.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c099e92a691943fb8a735325e26ee777
+15:24:32.871 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser closed
+15:24:50.506 [main] INFO  com.testCases.TC002_LoginTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+15:24:50.521 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+15:25:34.596 [main] INFO  com.testCases.TC002_LoginTest - Browser closed
+19:18:12.818 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+19:18:12.945 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+19:22:38.750 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+19:22:38.766 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest *****
+19:22:38.963 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'My Account'
+19:22:39.644 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'Register'
+19:22:39.652 [main] INFO  com.testCases.TC001_AccountRegisterTest - Filling in customer details...
+19:22:41.354 [main] INFO  com.testCases.TC001_AccountRegisterTest - Confirmation Message: Your Account Has Been Created!
+19:22:41.361 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest *****
+19:22:43.892 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser closed
+19:22:48.159 [main] INFO  com.testCases.TC002_LoginTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+19:22:48.165 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+19:22:48.292 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting MyAccount ******
+19:22:48.800 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting LoginPage ******
+19:22:52.528 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest MyAccountPage******
+19:22:52.596 [main] INFO  com.testCases.TC002_LoginTest - ****** Finished TC002_LoginTest ******
+19:22:54.891 [main] INFO  com.testCases.TC002_LoginTest - Browser closed
+19:33:58.922 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+19:33:59.131 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest *****
+19:33:59.712 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'My Account'
+19:34:00.653 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'Register'
+19:34:00.658 [main] INFO  com.testCases.TC001_AccountRegisterTest - Filling in customer details...
+19:34:03.353 [main] INFO  com.testCases.TC001_AccountRegisterTest - Confirmation Message: Your Account Has Been Created!
+19:34:03.359 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest *****
+19:34:05.759 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser closed
+19:34:08.542 [main] INFO  com.testCases.TC002_LoginTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+19:34:08.549 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+19:34:10.466 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting MyAccount ******
+19:34:11.249 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting LoginPage ******
+19:34:13.083 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest MyAccountPage******

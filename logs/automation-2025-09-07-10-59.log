@@ -1,0 +1,56 @@
+09:33:32.948 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+09:34:08.536 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+09:34:08.766 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:44:16.519 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+10:44:16.990 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:45:38.571 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+10:45:38.963 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:46:09.080 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+10:46:09.466 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:46:19.776 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+10:46:20.238 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+10:46:20.993 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+10:46:20.998 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+10:46:22.888 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Vailidating expected message ***** 
+10:46:22.957 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest ***** 
+10:48:31.347 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+10:48:31.754 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:48:37.258 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+10:48:37.843 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+10:48:38.701 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+10:48:38.712 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+10:48:40.728 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Vailidating expected message ***** 
+10:48:40.798 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest ***** 
+10:49:44.178 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+10:49:44.773 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:53:07.714 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+10:53:08.217 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:54:56.088 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+10:54:56.415 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:56:49.178 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+10:56:49.505 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:58:06.425 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+10:58:06.705 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+10:59:33.024 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\test-output\testng-failed.xml"

@@ -1,0 +1,45 @@
+19:44:35.279 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+19:44:35.502 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+19:44:38.861 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+19:44:38.895 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+19:44:42.185 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Vailidating expected message ***** 
+19:44:42.293 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest ***** 
+19:46:02.725 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+19:46:02.946 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+19:46:05.885 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+19:46:05.899 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+19:46:08.768 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Vailidating expected message ***** 
+19:46:08.833 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest ***** 
+20:04:04.308 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+20:04:04.494 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+20:04:05.855 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+20:04:05.870 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+20:04:09.326 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Vailidating expected message ***** 
+20:04:09.420 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest ***** 
+20:04:56.591 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+20:04:56.769 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+20:05:02.905 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+20:05:02.926 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+20:05:07.271 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Vailidating expected message ***** 
+20:05:07.327 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest ***** 
+20:09:19.484 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+20:09:19.703 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+20:09:20.330 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+20:09:20.336 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+20:09:22.036 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Vailidating expected message ***** 
+20:09:22.100 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest ***** 
+20:09:39.011 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+20:09:39.234 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+20:09:41.017 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+20:09:41.018 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+20:09:43.355 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Vailidating expected message ***** 
+20:09:43.483 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest ***** 
+20:10:47.712 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+20:10:50.313 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+20:10:52.703 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+20:10:52.713 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+20:10:52.733 [TestNG-tests-2] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+20:10:52.879 [TestNG-tests-2] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Myaccount ***** 
+20:10:53.962 [TestNG-tests-2] INFO  com.testCases.TC001_AccountRegisterTest - ***** clicked on Register ***** 
+20:10:53.962 [TestNG-tests-2] INFO  com.testCases.TC001_AccountRegisterTest - ***** Providing customer details ***** 
+20:10:56.197 [TestNG-tests-2] INFO  com.testCases.TC001_AccountRegisterTest - ***** Vailidating expected message ***** 

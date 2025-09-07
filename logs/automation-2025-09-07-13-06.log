@@ -1,0 +1,53 @@
+12:57:53.548 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+12:57:53.874 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+12:57:53.900 [main] ERROR com.testCases.TC001_AccountRegisterTest - Test Failed...
+12:57:53.900 [main] DEBUG com.testCases.TC001_AccountRegisterTest - Debug logs...
+12:58:38.149 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+12:58:38.258 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+12:58:38.534 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+12:58:38.927 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+12:58:38.956 [main] ERROR com.testCases.TC001_AccountRegisterTest - Test Failed...
+12:58:38.956 [main] DEBUG com.testCases.TC001_AccountRegisterTest - Debug logs...
+13:01:46.830 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+13:01:46.941 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+13:01:47.182 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+13:01:47.609 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+13:01:47.636 [main] ERROR com.testCases.TC001_AccountRegisterTest - Test Failed...
+13:01:47.636 [main] DEBUG com.testCases.TC001_AccountRegisterTest - Debug logs...
+13:03:17.107 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+13:03:17.210 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+13:03:17.457 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+13:03:29.639 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+13:03:32.534 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser closed
+13:05:37.452 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+13:05:37.560 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+13:05:37.778 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+13:05:42.401 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+13:05:42.424 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest *****
+13:05:42.773 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'My Account'
+13:05:43.440 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'Register'
+13:05:43.453 [main] INFO  com.testCases.TC001_AccountRegisterTest - Filling in customer details...
+13:05:45.409 [main] INFO  com.testCases.TC001_AccountRegisterTest - Confirmation Message: Your Account Has Been Created!
+13:05:45.413 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest *****
+13:05:47.995 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser closed
+13:06:19.292 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+13:06:19.396 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+13:06:19.696 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+13:06:48.705 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+13:06:48.762 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest *****
+13:06:48.984 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'My Account'
+13:06:50.079 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'Register'
+13:06:50.084 [main] INFO  com.testCases.TC001_AccountRegisterTest - Filling in customer details...
+13:06:52.185 [main] INFO  com.testCases.TC001_AccountRegisterTest - Confirmation Message: Your Account Has Been Created!

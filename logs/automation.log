@@ -1,0 +1,17 @@
+19:34:13.188 [main] INFO  com.testCases.TC002_LoginTest - ****** Finished TC002_LoginTest ******
+19:34:15.509 [main] INFO  com.testCases.TC002_LoginTest - Browser closed
+19:40:36.580 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+19:40:36.614 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest *****
+19:40:37.503 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'My Account'
+19:40:38.393 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'Register'
+19:40:38.400 [main] INFO  com.testCases.TC001_AccountRegisterTest - Filling in customer details...
+19:40:40.823 [main] INFO  com.testCases.TC001_AccountRegisterTest - Confirmation Message: Your Account Has Been Created!
+19:40:40.828 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest *****
+19:40:43.209 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser closed
+19:40:46.093 [main] INFO  com.testCases.TC002_LoginTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+19:40:46.107 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+19:40:48.161 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting MyAccount ******
+19:40:48.698 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting LoginPage ******
+19:40:49.139 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest MyAccountPage******
+19:40:51.469 [main] INFO  com.testCases.TC002_LoginTest - ****** Finished TC002_LoginTest ******
+19:40:53.846 [main] INFO  com.testCases.TC002_LoginTest - Browser closed

@@ -1,0 +1,49 @@
+13:06:52.194 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest *****
+13:06:54.848 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser closed
+13:06:57.453 [main] INFO  com.testCases.TC002_LoginTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+13:06:57.480 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+13:06:58.863 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting MyAccount ******
+13:06:59.318 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting LoginPage ******
+13:06:59.778 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest MyAccountPage******
+13:07:00.617 [main] INFO  com.testCases.TC002_LoginTest - ****** Finished TC002_LoginTest ******
+13:07:03.004 [main] INFO  com.testCases.TC002_LoginTest - Browser closed
+13:08:55.606 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+13:08:55.726 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+13:08:56.155 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+13:09:03.413 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+13:09:03.455 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest *****
+13:09:03.859 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'My Account'
+13:09:04.875 [main] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'Register'
+13:09:04.885 [main] INFO  com.testCases.TC001_AccountRegisterTest - Filling in customer details...
+13:09:07.946 [main] INFO  com.testCases.TC001_AccountRegisterTest - Confirmation Message: Your Account Has Been Created!
+13:09:07.954 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest *****
+13:09:10.326 [main] INFO  com.testCases.TC001_AccountRegisterTest - Browser closed
+13:09:13.519 [main] INFO  com.testCases.TC002_LoginTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+13:09:13.525 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+13:09:13.883 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting MyAccount ******
+13:09:14.318 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting LoginPage ******
+13:09:14.834 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest MyAccountPage******
+13:09:15.680 [main] INFO  com.testCases.TC002_LoginTest - ****** Finished TC002_LoginTest ******
+13:09:18.043 [main] INFO  com.testCases.TC002_LoginTest - Browser closed
+13:10:42.887 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\crossbrowsertesting.xml"
+13:10:43.438 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\crossbrowsertesting.xml
+
+13:10:43.843 [TestNG-tests-2] ERROR com.testCases.TC001_AccountRegisterTest - Unsupported browser: firi
+13:10:50.531 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - Browser launched and navigated to: https://tutorialsninja.com/demo/
+13:10:50.579 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest *****
+13:10:50.901 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'My Account'
+13:10:51.764 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - Clicked on 'Register'
+13:10:51.779 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - Filling in customer details...
+13:10:54.656 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - Confirmation Message: Your Account Has Been Created!
+13:10:54.665 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - ***** Finished TC001_AccountRegisterTest *****
+13:10:58.561 [TestNG-tests-1] INFO  com.testCases.TC001_AccountRegisterTest - Browser closed
+15:10:32.927 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\girddocker.xml"
+15:10:33.022 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+15:10:33.297 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\girddocker.xml
+
+15:11:49.568 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\girddocker.xml"
+15:11:49.641 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.

@@ -1,0 +1,53 @@
+12:48:05.938 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:48:05.942 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:48:05.943 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:48:05.993 [main] INFO  com.testCases.TC003_LoginDDT - ****** Starting TC003_LoginDDT ******
+12:48:06.038 [main] ERROR com.testCases.TC003_LoginDDT - Exception occurred in TC003_LoginDDT: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+12:48:48.028 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+12:48:48.457 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+12:48:48.847 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+12:48:48.866 [main] ERROR com.testCases.TC001_AccountRegisterTest - Test Failed...
+12:48:48.866 [main] DEBUG com.testCases.TC001_AccountRegisterTest - Debug logs...
+12:49:18.389 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+12:49:18.688 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+12:49:18.996 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+12:49:19.023 [main] ERROR com.testCases.TC001_AccountRegisterTest - Test Failed...
+12:49:19.023 [main] DEBUG com.testCases.TC001_AccountRegisterTest - Debug logs...
+12:50:34.586 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml"
+12:50:34.983 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\grouping.xml
+
+12:50:56.935 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+12:50:57.324 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+12:50:57.653 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+12:50:57.673 [main] ERROR com.testCases.TC001_AccountRegisterTest - Test Failed...
+12:50:57.674 [main] DEBUG com.testCases.TC001_AccountRegisterTest - Debug logs...
+12:54:08.213 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+12:54:08.628 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+12:54:08.956 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+12:54:08.995 [main] ERROR com.testCases.TC001_AccountRegisterTest - Test Failed...
+12:54:08.995 [main] DEBUG com.testCases.TC001_AccountRegisterTest - Debug logs...
+12:55:31.470 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+12:55:31.874 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+12:55:32.202 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+12:55:32.246 [main] ERROR com.testCases.TC001_AccountRegisterTest - Test Failed...
+12:55:32.246 [main] DEBUG com.testCases.TC001_AccountRegisterTest - Debug logs...
+12:56:28.709 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
+12:56:29.045 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml
+
+12:56:29.415 [main] INFO  com.testCases.TC001_AccountRegisterTest - ***** Starting TC001_AccountRegisterTest ***** 
+12:56:29.446 [main] ERROR com.testCases.TC001_AccountRegisterTest - Test Failed...
+12:56:29.446 [main] DEBUG com.testCases.TC001_AccountRegisterTest - Debug logs...
+12:56:32.501 [main] INFO  com.testCases.TC002_LoginTest - ****** Starting TC002_LoginTest ******
+12:57:53.222 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\eclipse-workspace\GVReddy_AutomationWorld_Project\OpenCartFramework_03\master.xml"
